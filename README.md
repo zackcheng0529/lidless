@@ -74,3 +74,7 @@ echo open > /tmp/lid
 LIDLESS_FAKE_LID=/tmp/lid build/Lidless.app/Contents/MacOS/Lidless --dry-run -idleMinutes 1
 echo closed > /tmp/lid   # in another terminal; watch Console or stderr
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
